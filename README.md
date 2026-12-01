@@ -46,12 +46,12 @@ Total: **26,124** lines of code across **67** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 1 | 0 | 1 | 0 |
-| last60d | 2026-10-01 | 0 | 0 | 1 | 0 | 2 | 0 |
-| 90d | 2026-09-01 | 0 | 0 | 3 | 0 | 2 | 0 |
-| last180d | 2026-06-03 | 3 | 4 | 3 | 0 | 2 | 17 |
-| 360d | 2025-12-05 | 27 | 38 | 4 | 29 | 3 | 258 |
-| last720d | 2024-12-10 | 27 | 38 | 4 | 29 | 3 | 285 |
+| 30d | 2026-11-01 | 0 | 0 | 1 | 0 | 1 | 0 |
+| last60d | 2026-10-02 | 0 | 0 | 1 | 0 | 2 | 0 |
+| 90d | 2026-09-02 | 0 | 0 | 3 | 0 | 2 | 0 |
+| last180d | 2026-06-04 | 2 | 3 | 3 | 0 | 2 | 17 |
+| 360d | 2025-12-06 | 27 | 38 | 4 | 29 | 3 | 258 |
+| last720d | 2024-12-11 | 27 | 38 | 4 | 29 | 3 | 285 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for hermes-control-interface lives in the [x-cmd/install](https
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:27:46Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T19:17:38Z._
